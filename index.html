@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWS UZ - Yangiliklar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">NEWS<span>UZ.</span></a>
+
+            <nav class="nav-links">
+                <a href="#home">Bosh sahifa</a>
+                <a href="#news">Yangiliklar</a>
+                <a href="#about">Biz haqimizda</a>
+            </nav>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Yangilik qidirish...">
+                <button id="searchBtn">⌕</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <span class="hero-label">SO‘NGGI YANGILIKLAR</span>
+            <h1>Dunyodagi eng muhim yangiliklardan xabardor bo‘ling!</h1>
+            <p>Eng so‘nggi xabarlar, qiziqarli voqealar va dolzarb ma'lumotlar bir joyda.</p>
+            <a href="#news" class="hero-btn">Yangiliklarni ko‘rish →</a>
+        </div>
+    </section>
+
+    <!-- CATEGORY -->
+    <section class="container categories">
+        <h2>Bo‘limlar</h2>
+        <div class="category-list" id="categoryList">
+            <button class="category active" data-category="Barchasi">Barchasi</button>
+            <button class="category" data-category="O‘zbekiston">O‘zbekiston</button>
+            <button class="category" data-category="Dunyo">Dunyo</button>
+            <button class="category" data-category="Sport">Sport</button>
+            <button class="category" data-category="Texnologiya">Texnologiya</button>
+            <button class="category" data-category="Biznes">Biznes</button>
+        </div>
+    </section>
+
+    <!-- NEWS -->
+    <main class="container news-section" id="news">
+        <div class="section-heading">
+            <div>
+                <span class="small-title">BIZNING PORTAL</span>
+                <h2>So‘nggi yangiliklar</h2>
+            </div>
+            <span class="news-count" id="newsCount"></span>
+        </div>
+
+        <div class="news-grid" id="newsGrid"></div>
+
+        <p class="no-results" id="noResults">
+            Afsuski, yangilik topilmadi.
+        </p>
+    </main>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>NEWS UZ haqida</h2>
+            <p>
+                NEWS UZ — yangiliklarni qulay va tez o‘qish uchun
+                yaratilgan zamonaviy axborot sayti.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">NEWS<span>UZ.</span></a>
+            <p>© 2026 NEWS UZ. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- NEWS MODAL -->
+    <div class="modal" id="newsModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <img id="modalImage" src="" alt="Yangilik rasmi">
+            <span id="modalCategory" class="modal-category"></span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDate" class="modal-date"></p>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
